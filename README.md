@@ -1,4 +1,4 @@
-# CarrerFlow
+# CareerFlow
 
 Internship & Placement Tracker: React + FastAPI, with a Git, Pytest, Docker, GitHub Actions and Render pipeline.
 
